@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Manoj Dubey - Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="#hero">Vivek Manoj Dubey</a>
+                </div>
+                <div class="menu-toggle">
+                    <div class="hamburger"></div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Vivek Manoj Dubey</h1>
+            <p>Passionate Web Developer</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="https://via.placeholder.com/150" alt="Vivek Manoj Dubey">
+            <p>I’m Vivek Manoj Dubey, a Computer Science student at Nagindas Khandwala College and a passionate web developer who believes good design should make life simpler, not louder. I enjoy turning ideas into clean, responsive, and functional websites that speak for themselves.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project">
+                    <img src="https://via.placeholder.com/300x200" alt="Swasthya Project">
+                    <h3>Swasthya - Hospital Management System</h3>
+                    <p>A comprehensive hospital management system designed to streamline patient care and administrative tasks.</p>
+                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript, PHP, MySQL</p>
+                </div>
+                <div class="project">
+                    <img src="https://via.placeholder.com/300x200" alt="CRM Solution Project">
+                    <h3>Custom CRM Solution</h3>
+                    <p>A custom CRM solution that blends logic with usability to help businesses manage customer relationships more effectively.</p>
+                    <p><strong>Technologies:</strong> Bootstrap, jQuery, PHP, MySQL</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>Bootstrap</li>
+                <li>jQuery</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <!--
+                To make this contact form work, you need to create a form on Formspree.io and replace the action URL below.
+                Follow these steps:
+                1. Go to https://formspree.io/
+                2. Create a new form.
+                3. Copy the endpoint URL provided by Formspree.
+                4. Replace "https://formspree.io/f/your_form_id" with your Formspree endpoint URL.
+            -->
+            <form id="contact-form" action="https://formspree.io/f/your_form_id" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div id="form-status"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
